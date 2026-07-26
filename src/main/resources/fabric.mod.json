@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "offline-skin-cache",
+  "version": "1.0.0",
+  "name": "Offline Skin Cache",
+  "description": "Кэширует скины Ely.By и модели CPM для офлайн-игры на Fabric 26.1.2",
+  "authors": ["YourName"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/offline-skin-cache/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.offlineskin.OfflineSkinCacheClient"
+    ],
+    "modmenu": [
+      "com.offlineskin.integration.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": ">=0.149.1"
+  },
+  "suggests": {
+    "customizableplayermodels": "*",
+    "modmenu": ">=18.0.0-alpha.8"
+  },
+  "custom": {
+    "modmenu": {
+      "update_checker": false
+    }
+  }
+}
